@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Routes>
+  <Route id="1" name="Москва - Санкт-Петербург">
+    <Schedule>
+      <Day date="2025-11-28" seats="39" />
+      <Day date="2025-11-29" seats="35" />
+      <Day date="2025-11-30" seats="20" />
+    </Schedule>
+  </Route>
+  <Route id="2" name="Киев - Львов">
+    <Schedule>
+      <Day date="2025-11-28" seats="25" />
+      <Day date="2025-11-29" seats="30" />
+    </Schedule>
+  </Route>
+  <Route id="3" name="Минск - Гомель">
+    <Schedule>
+      <Day date="2025-11-29" seats="50" />
+      <Day date="2025-12-01" seats="50" />
+    </Schedule>
+  </Route>
+</Routes>
